@@ -20,6 +20,8 @@
             justify-content: space-between;
             background-color: black;
             color: white;
+            position:sticky;
+            top:0px;
         }
         .user_info img {
             width: 70px;
@@ -88,7 +90,7 @@
         .card,.do-card p{
             color: gray;
         }
-        .card,.do-card,.declaration {
+        .card,.do-card {
             border: 1px solid gray;
             padding: 20px;
         }
@@ -122,7 +124,7 @@
         }
         .achievements-contact-container {
             display: flex;
-            justify-content: space-evenly;
+            justify-content: space-between;
             background-color: black;
             color: gray;
             padding: 3% 5%;
@@ -164,19 +166,26 @@
             color:green;
             font-size:3rem;
         }
-        .declaration-container{
-            background-color:rgb(0, 0, 0);
+        footer{
+            background-color:black;
             color:white;
-            margin:0px;
-            padding:3% 5%;
+            padding:1% 5%;
+            line-height:1.3;
         }
-        .declaration i{
+        .content-block{
+            display:flex;
+            border: 1px solid rgba(255, 255, 255, 0.533);
+            border-radius:8px;
+            justify-content:space-between;
+            padding:20px;
+        }
+        .content-block i{
             color:green;
-            font-size:3rem;
+            font-size:2.5rem;
         }
-        .declaration-container h4{
-            text-align:right;
-            padding-right: 10%;
+        .name-line{
+            color:green;
+            padding-top:25px;
         }
     </style>
 </head>
@@ -326,13 +335,13 @@
             </div>
         </div>
     </div>
-    <div class="declaration-container">
+    <footer>
         <h1>Declaration</h1>
-        <div class="declaration">
-            <p><i class="fa-solid fa-quote-left"></i>I hereby declare that all the information provided is true and 
-            correct to the best of my knowledge.</p>
-            <h4>B.Chaitanya</h4>
+        <div class="content-block">
+            <p><i class="fa-solid fa-quote-left"></i>I here by declare the above information is true and 
+                correct to the best of my knowledge.</p>
+            <p class="name-line">B.Chaitanya</p>
         </div>
-    </div>
+    </footer>
 </body>
 </html>
